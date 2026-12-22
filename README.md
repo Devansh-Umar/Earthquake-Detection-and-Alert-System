@@ -51,19 +51,23 @@ The alert is triggered when -
 | MPU6050 | SDA | A4 |
 | MPU6050 | SCL | A5 |
 | MPU6050 | GND | GND |
-| MPU6050 | VCC | VCC |
+| MPU6050 | VCC | 5V |
 | I2C LCD | SDA | A4 |
 | I2C LCD | SCL | A5 |
 | I2C LCD | VCC | 5V |
 | I2C LCD | GND | GND |
-| Buzzer | Signal | D12 |
+| Buzzer | Red Wire | D12 |
+| Buzzer | Black Wire | GND |
 | LED | Anode (through resistor) | D13 |
 | LED | Cathode | GND |
 
 
 ## Circuit Diagram
 
-<!-- Insert circuit diagram here -->
+<p align="center">
+  <img src="Earthquake_Schematic.jpeg" width="600" alt="Circuit Schematic">
+</p>
+
 
 ## System Features
 
@@ -85,7 +89,10 @@ The alert is triggered when -
 
 ## Implementation
 
-<!-- Insert hardware or simulation images here -->
+<p align="center">
+  <img src="Breadboard_Circuit.jpeg" width="600" alt="Circuit Schematic">
+</p>
+
 
 ## Learning Outcomes
 
@@ -116,3 +123,5 @@ It is an educational prototype demonstrating the basic concept of seismic vibrat
 ## Conclusion
 
 This project helped me understand how acceleration measurements can be utilised for vibration detection and how sensor interfacing, calibration and threshold-based logic can be combined to develop a basic monitoring and alert system.
+
+### If you find this project useful, a star ⭐ on my repository would be memorable for me.
